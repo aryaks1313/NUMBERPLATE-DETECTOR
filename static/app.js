@@ -179,7 +179,7 @@ async function initializeApp() {
             isAdmin ? "Administrator" : "Service Advisor";
 
         $("userAvatar").textContent =
-            (currentUser.name || currentUser.username || "CS")
+            (currentUser.name || currentUser.username || "?")
                 .substring(0, 2)
                 .toUpperCase();
 

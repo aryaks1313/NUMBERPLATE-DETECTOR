@@ -49,7 +49,7 @@ from app.services.google_oauth import gmail_oauth_status
 
 Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="Coastal Star Service Gate Intelligence",version="3.0")
+app = FastAPI(title="Number Plate Detector",version="3.0")
 
 STATIC_DIR = BASE_DIR / "static"
 UPLOAD_DIR = BASE_DIR / "uploads"
@@ -116,7 +116,7 @@ def dashboard_page():
 def health():
     return {
         "status": "running",
-        "application": "Coastal Star Service Gate"
+        "application": "Number Plate Detector"
     }
 
 

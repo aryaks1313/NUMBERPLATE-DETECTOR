@@ -63,13 +63,8 @@ button {
 .brand-mark {
     width: 43px;
     height: 43px;
-    display: grid;
-    place-items: center;
-    background: var(--gold);
-    color: var(--navy);
-    border-radius: 12px;
-    font-family: 'Manrope', sans-serif;
-    font-weight: 800;
+    display: block;
+    flex-shrink: 0;
 }
 
 .brand h2 {
